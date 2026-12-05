@@ -71,13 +71,20 @@
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=luminous-luca-dev&theme=github_dark" />
-    <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=luminous-luca-dev&theme=default" alt="GitHub profile details" />
+    <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=luminous-luca-dev&theme=default" alt="GitHub profile details" width="700" />
   </picture>
 </p>
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-streak-stats.herokuapp.com/?user=luminous-luca-dev&theme=github-dark" />
-    <img src="https://github-readme-streak-stats.herokuapp.com/?user=luminous-luca-dev&theme=default" alt="GitHub contribution streak" />
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/language-stats-dark.svg" />
+    <img src="./assets/language-stats-light.svg" alt="Programming language proportions by code size" width="700" />
+  </picture>
+</p>
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-streak-stats.herokuapp.com/?user=luminous-luca-dev&theme=github-dark&card_width=700" />
+    <img src="https://github-readme-streak-stats.herokuapp.com/?user=luminous-luca-dev&theme=default&card_width=700" alt="GitHub contribution streak" width="700" />
   </picture>
 </p>
