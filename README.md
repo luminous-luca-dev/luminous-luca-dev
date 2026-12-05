@@ -18,7 +18,7 @@
   <a href="#" target="_blank" rel="noreferrer">
     <img src="https://cdn.simpleicons.org/qiita/55C500" alt="Qiita" height="40" width="40" />
   </a>&nbsp;&nbsp;
-  <a href="#" target="_blank" rel="noreferrer">
+  <a href="https://note.com/luca_lumitec" target="_blank" rel="noreferrer">
     <picture>
       <source media="(prefers-color-scheme: dark)" srcset="https://cdn.simpleicons.org/note/ffffff" />
       <img src="https://cdn.simpleicons.org/note/000000" alt="note" height="40" width="40" />
