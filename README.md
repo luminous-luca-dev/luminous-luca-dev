@@ -10,13 +10,13 @@
 
 <p>
   <a href="https://x.com/luca_lumitec" target="_blank" rel="noreferrer">
-    <img src="https://cdn.simpleicons.org/x" alt="X" height="40" width="40" />
+    <img src="https://cdn.simpleicons.org/x/ffffff" alt="X" height="40" width="40" />
   </a>
   <a href="#" target="_blank" rel="noreferrer">
     <img src="https://cdn.simpleicons.org/qiita" alt="Qiita" height="40" width="40" />
   </a>
   <a href="#" target="_blank" rel="noreferrer">
-    <img src="https://cdn.simpleicons.org/note" alt="note" height="40" width="40" />
+    <img src="https://cdn.simpleicons.org/note/ffffff" alt="note" height="40" width="40" />
   </a>
 </p>
 
@@ -37,7 +37,7 @@
       <br>TensorFlow
     </td>
     <td align="center" width="96">
-      <a href="https://www.ibm.com/quantum/qiskit" target="_blank" rel="noreferrer"><img src="https://skillicons.dev/icons?i=qiskit" alt="Qiskit" width="40" height="40" /></a>
+      <a href="https://www.ibm.com/quantum/qiskit" target="_blank" rel="noreferrer"><img src="https://cdn.simpleicons.org/qiskit/6929C4" alt="Qiskit" width="40" height="40" /></a>
       <br>Qiskit
     </td>
     <td align="center" width="96">
@@ -51,7 +51,7 @@
   </tr>
   <tr>
     <td align="center" width="96">
-      <a href="https://nextjs.org" target="_blank" rel="noreferrer"><img src="https://cdn.worldvectorlogo.com/logos/nextjs-2.svg" alt="Next.js" width="40" height="40" /></a>
+      <a href="https://nextjs.org" target="_blank" rel="noreferrer"><img src="https://cdn.simpleicons.org/nextdotjs/ffffff" alt="Next.js" width="40" height="40" /></a>
       <br>Next.js
     </td>
     <td align="center" width="96">
@@ -77,7 +77,7 @@
   </tr>
   <tr>
     <td align="center" width="96">
-      <a href="https://render.com/" target="_blank" rel="noreferrer"><img src="https://skillicons.dev/icons?i=render" alt="Render" width="40" height="40" /></a>
+      <a href="https://render.com/" target="_blank" rel="noreferrer"><img src="https://cdn.simpleicons.org/render/46E3B7" alt="Render" width="40" height="40" /></a>
       <br>Render
     </td>
     <td align="center" width="96">
@@ -129,7 +129,7 @@
   </tr>
   <tr>
     <td align="center" width="96">
-      <a href="https://canvasjs.com" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/Hardik0307/Hardik0307/master/assets/canvasjs-charts.svg" alt="CanvasJS" width="40" height="40" /></a>
+      <a href="https://canvasjs.com" target="_blank" rel="noreferrer"><img src="https://cdn.simpleicons.org/canvas/5B9BD5" alt="CanvasJS" width="40" height="40" /></a>
       <br>CanvasJS
     </td>
   </tr>
