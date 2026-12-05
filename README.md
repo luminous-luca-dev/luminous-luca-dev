@@ -6,18 +6,18 @@
   <img src="https://komarev.com/ghpvc/?username=luminous-luca-dev&label=Profile%20views&color=0e75b6&style=flat" alt="Profile views" />
 </p>
 
-## Connect with me
+<h2 align="center">Connect with me</h2>
 
-<p>
+<p align="center">
   <a href="https://x.com/luca_lumitec" target="_blank" rel="noreferrer">
     <picture>
       <source media="(prefers-color-scheme: dark)" srcset="https://cdn.simpleicons.org/x/ffffff" />
       <img src="https://cdn.simpleicons.org/x/000000" alt="X" height="40" width="40" />
     </picture>
-  </a>
+  </a>&nbsp;&nbsp;
   <a href="#" target="_blank" rel="noreferrer">
     <img src="https://cdn.simpleicons.org/qiita" alt="Qiita" height="40" width="40" />
-  </a>
+  </a>&nbsp;&nbsp;
   <a href="#" target="_blank" rel="noreferrer">
     <picture>
       <source media="(prefers-color-scheme: dark)" srcset="https://cdn.simpleicons.org/note/ffffff" />
