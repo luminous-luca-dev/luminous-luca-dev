@@ -52,7 +52,7 @@
   <a href="https://www.linux.org/" target="_blank" rel="noreferrer" title="Linux"><img src="https://cdn.simpleicons.org/linux/FCC624" alt="Linux" width="40" height="40" /></a>
   <a href="https://developer.mozilla.org/docs/Web/JavaScript" target="_blank" rel="noreferrer" title="JavaScript"><img src="https://cdn.simpleicons.org/javascript/F7DF1E" alt="JavaScript" width="40" height="40" /></a>
   <a href="https://vuejs.org/" target="_blank" rel="noreferrer" title="Vue"><img src="https://cdn.simpleicons.org/vuedotjs/4FC08D" alt="Vue" width="40" height="40" /></a>
-  <a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer" title="CSS"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="CSS" width="40" height="40" /></a>
+  <!-- <a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer" title="CSS"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="CSS" width="40" height="40" /></a> -->
   <a href="https://html.spec.whatwg.org/" target="_blank" rel="noreferrer" title="HTML"><img src="https://cdn.simpleicons.org/html5/E34F26" alt="HTML" width="40" height="40" /></a>
   <a href="https://pandas.pydata.org/" target="_blank" rel="noreferrer" title="Pandas">
     <picture>
