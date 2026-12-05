@@ -10,13 +10,19 @@
 
 <p>
   <a href="https://x.com/luca_lumitec" target="_blank" rel="noreferrer">
-    <img src="https://cdn.simpleicons.org/x/ffffff" alt="X" height="40" width="40" />
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="https://cdn.simpleicons.org/x/ffffff" />
+      <img src="https://cdn.simpleicons.org/x/000000" alt="X" height="40" width="40" />
+    </picture>
   </a>
   <a href="#" target="_blank" rel="noreferrer">
     <img src="https://cdn.simpleicons.org/qiita" alt="Qiita" height="40" width="40" />
   </a>
   <a href="#" target="_blank" rel="noreferrer">
-    <img src="https://cdn.simpleicons.org/note/ffffff" alt="note" height="40" width="40" />
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="https://cdn.simpleicons.org/note/ffffff" />
+      <img src="https://cdn.simpleicons.org/note/000000" alt="note" height="40" width="40" />
+    </picture>
   </a>
 </p>
 
@@ -45,13 +51,18 @@
       <br>TypeScript
     </td>
     <td align="center" width="96">
-      <a href="https://react.dev/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original-wordmark.svg" alt="React" width="40" height="40" /></a>
+      <a href="https://react.dev/" target="_blank" rel="noreferrer"><img src="https://cdn.simpleicons.org/react/61DAFB" alt="React" width="40" height="40" /></a>
       <br>React
     </td>
   </tr>
   <tr>
     <td align="center" width="96">
-      <a href="https://nextjs.org" target="_blank" rel="noreferrer"><img src="https://cdn.simpleicons.org/nextdotjs/ffffff" alt="Next.js" width="40" height="40" /></a>
+      <a href="https://nextjs.org" target="_blank" rel="noreferrer">
+        <picture>
+          <source media="(prefers-color-scheme: dark)" srcset="https://cdn.simpleicons.org/nextdotjs/ffffff" />
+          <img src="https://cdn.simpleicons.org/nextdotjs/000000" alt="Next.js" width="40" height="40" />
+        </picture>
+      </a>
       <br>Next.js
     </td>
     <td align="center" width="96">
@@ -138,9 +149,15 @@
 ## GitHub Activity
 
 <p align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=luminous-luca-dev" alt="GitHub profile details" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=luminous-luca-dev&theme=github_dark" />
+    <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=luminous-luca-dev&theme=default" alt="GitHub profile details" />
+  </picture>
 </p>
 
 <p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=luminous-luca-dev" alt="GitHub contribution streak" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-streak-stats.herokuapp.com/?user=luminous-luca-dev&theme=github-dark" />
+    <img src="https://github-readme-streak-stats.herokuapp.com/?user=luminous-luca-dev&theme=default" alt="GitHub contribution streak" />
+  </picture>
 </p>
