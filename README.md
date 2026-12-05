@@ -3,6 +3,15 @@
 <h3 align="center">Student Engineer | AI and Quantum Computing</h3>
 
 <p align="center">
+  <a href="https://lucahome.pages.dev/">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="./assets/portfolio_dark_link.png" />
+      <img src="./assets/portfolio_light_link.png" alt="Luca Portfolio preview — click to visit the live site" width="700" />
+    </picture>
+  </a>
+</p>
+
+<p align="center">
   <img src="https://komarev.com/ghpvc/?username=luminous-luca-dev&label=Profile%20views&color=0e75b6&style=flat" alt="Profile views" />
 </p>
 
