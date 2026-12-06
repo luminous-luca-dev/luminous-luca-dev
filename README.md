@@ -8,6 +8,8 @@
       <source media="(prefers-color-scheme: dark)" srcset="./assets/portfolio_dark_link.png" />
       <img src="./assets/portfolio_light_link.png" alt="Luca Portfolio preview — click to visit the live site" width="700" />
     </picture>
+    <br />
+    <strong>↗ OPEN MY PORTFOLIO</strong>
   </a>
 </p>
 
