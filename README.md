@@ -14,7 +14,7 @@
 </p>
 
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=luminous-luca-dev&label=Profile%20views&color=0e75b6&style=flat" alt="Profile views" />
+  <img src="https://komarev.com/ghpvc/?username=luminous-luca-dev&label=Profile%20views&color=0e75b6&style=flat" alt="" width="1" height="1" aria-hidden="true" />
 </p>
 
 <h2 align="center">Connect with me</h2>
