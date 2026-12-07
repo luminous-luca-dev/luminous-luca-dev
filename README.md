@@ -55,6 +55,7 @@
   <a href="https://tailwindcss.com/" target="_blank" rel="noreferrer" title="Tailwind CSS"><img src="https://cdn.simpleicons.org/tailwindcss/06B6D4" alt="Tailwind CSS" width="40" height="40" /></a>
   <a href="https://nodejs.org" target="_blank" rel="noreferrer" title="Node.js"><img src="https://cdn.simpleicons.org/nodedotjs/5FA04E" alt="Node.js" width="40" height="40" /></a>
   <a href="https://supabase.com/" target="_blank" rel="noreferrer" title="Supabase"><img src="https://cdn.simpleicons.org/supabase/3FCF8E" alt="Supabase" width="40" height="40" /></a>
+  <a href="https://onesignal.com/" target="_blank" rel="noreferrer" title="OneSignal"><img src="https://onesignal.com/favicon.svg" alt="OneSignal" width="40" height="40" /></a>
   <a href="https://www.postgresql.org" target="_blank" rel="noreferrer" title="PostgreSQL"><img src="https://cdn.simpleicons.org/postgresql/4169E1" alt="PostgreSQL" width="40" height="40" /></a>
   <a href="https://www.docker.com/" target="_blank" rel="noreferrer" title="Docker"><img src="https://cdn.simpleicons.org/docker/2496ED" alt="Docker" width="40" height="40" /></a>
   <a href="https://render.com/" target="_blank" rel="noreferrer" title="Render"><img src="https://cdn.simpleicons.org/render/46E3B7" alt="Render" width="40" height="40" /></a>
